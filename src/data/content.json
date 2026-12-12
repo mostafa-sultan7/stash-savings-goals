@@ -1,0 +1,23 @@
+{
+  "templates": [
+    { "name": "Buy a car", "icon": "car-sport", "color": "#3B82F6" },
+    { "name": "New phone", "icon": "phone-portrait", "color": "#8B5CF6" },
+    { "name": "Emergency fund", "icon": "shield-checkmark", "color": "#10B981" },
+    { "name": "Travel", "icon": "airplane", "color": "#0EA5E9" },
+    { "name": "Wedding", "icon": "heart", "color": "#EC4899" },
+    { "name": "House", "icon": "home", "color": "#F59E0B" }
+  ],
+  "motivation": {
+    "start": ["Every goal starts with the first deposit.", "Small amounts add up faster than you think.", "Decide the amount, then make it automatic."],
+    "early": ["You’ve started, and that’s the hardest part.", "Momentum is building. Keep the streak alive.", "Consistency beats intensity. Keep showing up."],
+    "half": ["You’re well on your way.", "Halfway there is a big deal. Keep going.", "Look how far you’ve come."],
+    "close": ["The finish line is in sight!", "Just a little more. You’ve got this.", "Almost there. Stay the course."],
+    "done": ["Goal reached! Time to celebrate.", "You did it. Your future self says thanks.", "Target hit. What’s next?"]
+  },
+  "milestones": {
+    "0.25": "A quarter of the way there!",
+    "0.5": "Halfway! Great progress.",
+    "0.75": "Three quarters done. Almost there!",
+    "1": "You did it. Time to enjoy what you saved for."
+  }
+}
